@@ -8,10 +8,11 @@
 * Content to be refined - beyond scope of this course.
 * General: fast. Easy to use.
 * General: visually appealing to use.
+* User able to deselect one option clicked on in error - without having to restart the whole process.
 
 # Functionality
 
-# Options
+## Options
 1. "JavaScript Can Show HTML Elements" (Intro)
 2. "Using innerHTML" (Output)
 3. "JavaScript Functions and Events" (Where To)
