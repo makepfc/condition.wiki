@@ -29,6 +29,7 @@
 ## Book
 ### Duckett HTML & CSS
 * p.156 Checkbox.
+* p.161 Image Button.
 * p.149 How Forms Work. (incl. server side).
 * (Forms should use <label> for accessibility. p.163).
 * (Aligning form controls. p.346).
