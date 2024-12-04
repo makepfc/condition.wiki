@@ -25,6 +25,12 @@
 * https://www.w3schools.com/js/js_syntax.asp 4/12/24: JavaScript Literals; JavaScript Variables; JavaScript Expressions; JavaScript Comments; JavaScript Identifiers / Names; JavaScript is Case Sensitive; JavaScript and Camel Case.
 * https://www.w3schools.com/js/js_variables.asp 4/12/24: When to Use var, let, or const?; The Assignment Operator; JavaScript Data Types; Declaring a JavaScript Variable; Value = undefined.
 * &.
+* https://www.w3schools.com/js/js_let.asp 4/12/24: Block Scope; Global Scope; Cannot be Redeclared.
+* https://www.w3schools.com/js/js_const.asp 4/12/24: When to use JavaScript const?; Constant Arrays; Constant Objects; Block Scope.
+* https://www.w3schools.com/js/js_operators.asp 4/12/24: JavaScript String Addition.
+* https://www.w3schools.com/js/js_datatypes.asp 4/12/24: JavaScript Booleans; Undefined.
+* https://www.w3schools.com/js/js_functions.asp 4/12/24: JavaScript Functions; Why Functions?; The () Operator; Functions Used as Variable Values.
+* 
 
 ## Book
 ### Duckett HTML & CSS
