@@ -30,7 +30,18 @@
 * https://www.w3schools.com/js/js_operators.asp 4/12/24: JavaScript String Addition.
 * https://www.w3schools.com/js/js_datatypes.asp 4/12/24: JavaScript Booleans; Undefined.
 * https://www.w3schools.com/js/js_functions.asp 4/12/24: JavaScript Functions; Why Functions?; The () Operator; Functions Used as Variable Values.
-* 
+* https://www.w3schools.com/js/js_objects.asp 4/12/24: Accessing Object Properties
+* ...
+* https://www.w3schools.com/js/tryit.asp?filename=tryjs_dom_visibility 4/12/24: ("Hide text" / "Show text" buttons).
+* https://www.w3schools.com/js/tryit.asp?filename=tryjs_button_disabled 4/12/24: ("Click the "Disable" button to disable the "OK" button").
+* https://www.w3schools.com/js/tryit.asp?filename=tryjs_lightbulb 4/12/24: ("Click the light bulb to turn on/off the light.").
+* https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_onsubmit 4/12/24: "When a user clicks the submit button".
+* https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_onreset 4/12/24: "When a user clicks the reset button".
+* https://www.w3schools.com/js/tryit.asp?filename=tryjs_events 4/12/24: "Acting to the onclick event".
+* https://www.w3schools.com/js/tryit.asp?filename=tryjs_events_ondblclick 4/12/24: "When a text is double-clicked".
+* https://www.w3schools.com/js/tryit.asp?filename=tryjs_alert 4/12/24: "Display an alert box".
+* https://www.w3schools.com/js/js_htmldom_document.asp 4/12/24: Finding HTML Elements; Changing HTML Elements; Adding and Deleting Elements; Adding Events Handlers.
+* https://www.w3schools.com/js/js_htmldom_events.asp 4/12/24: Reacting to Events; HTML Event Attributes; Assign Events Using the HTML DOM; The onload and onunload Events; The onmouseover and onmouseout Events; The onmousedown, onmouseup and onclick Events.
 
 ## Book
 ### Duckett HTML & CSS
