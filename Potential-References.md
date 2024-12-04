@@ -5,6 +5,7 @@
 * https://www.w3schools.com/js/js_output.asp 4/12/24: Using innerHTML.
 * https://www.w3schools.com/js/js_statements.asp 4/12/24: JavaScript Code Blocks.
 * https://www.w3schools.com/js/js_syntax.asp 4/12/24: JavaScript Literals; JavaScript Variables; JavaScript Expressions; JavaScript Comments; JavaScript Identifiers / Names; JavaScript is Case Sensitive; JavaScript and Camel Case.
+* https://www.w3schools.com/js/js_variables.asp 4/12/24: When to Use var, let, or const?; The Assignment Operator; JavaScript Data Types; Declaring a JavaScript Variable; Value = undefined.
 
 ## Book
 * ...
