@@ -8,6 +8,9 @@
 * https://www.w3schools.com/js/js_variables.asp 4/12/24: When to Use var, let, or const?; The Assignment Operator; JavaScript Data Types; Declaring a JavaScript Variable; Value = undefined.
 
 ## Book
+### Duckett HTML & CSS
+* ...
+### Duckett JavaScript & jQuery
 * ...
 
 ## Look at
