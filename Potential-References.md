@@ -42,6 +42,9 @@
 * https://www.w3schools.com/js/tryit.asp?filename=tryjs_alert 4/12/24: "Display an alert box".
 * https://www.w3schools.com/js/js_htmldom_document.asp 4/12/24: Finding HTML Elements; Changing HTML Elements; Adding and Deleting Elements; Adding Events Handlers.
 * https://www.w3schools.com/js/js_htmldom_events.asp 4/12/24: Reacting to Events; HTML Event Attributes; Assign Events Using the HTML DOM; The onload and onunload Events; The onmouseover and onmouseout Events; The onmousedown, onmouseup and onclick Events.
+* https://www.w3schools.com/js/js_function_invocation.asp 4/12/24: Invoking a Function as a Method.
+* https://www.w3schools.com/js/tryit.asp?filename=tryjs_object_accessors_get 5/12/24: "This example uses a lang property to get the value of the language property".
+* https://www.w3schools.com/js/js_object_accessors.asp 5/12/24: JavaScript Function or Getter?
 
 ## Book
 ### Duckett HTML & CSS
@@ -54,7 +57,12 @@
 * &.
 ### Duckett JavaScript & jQuery
 * ...
-* p.574
+* p.162 If ... Else Statements
+* p.267 Changing Default Behaviour >>> preventDefault() / see p.574
+* p.276 Mouse Events
+* p.282 Form Events >>> click & dblclick; mouseover
+* p.574 Submitting Forms
+* p.584 Select Boxes
 
 ## Look at
 * https://www.w3schools.com/jsref/default.asp
