@@ -16,6 +16,7 @@
 1. "JavaScript Can Show HTML Elements" (Intro) - Not using because two separate buttons is too simple for what want to make.
 2. "Using innerHTML" (Output) - Not used because doesn't work on it's own / included in (3).
 3. "JavaScript Functions and Events" (Where To) - used for simple v1 JavaScript draft.
+4. If ... Else (Duckett) - To do.
 
 ## Web
 * https://www.w3schools.com/js/js_intro.asp 4/12/24: JavaScript Can Change HTML Content; JavaScript Can Change HTML Attribute Values; JavaScript Can Change HTML Styles (CSS); JavaScript Can Hide HTML Elements; JavaScript Can Show HTML Elements.
